@@ -4,7 +4,7 @@
 .insta__face { flex: none; width: clamp(56px, 7vw, 80px); height: auto; border-radius: 50%; }
 .insta__text { display: grid; min-width: 0; line-height: 1.35; }
 .insta__text strong { font-size: clamp(20px, 2.2vw, 28px); letter-spacing: -.03em; }
-.insta__text span { color: #0066cc; }
+.insta__text span { color: var(--link); }
 .insta__icon { flex: none; width: clamp(34px, 4vw, 46px); height: auto; aspect-ratio: 1; margin-left: auto; transition: transform .35s var(--ease); }
 .insta:hover .insta__icon { transform: scale(1.15) rotate(-6deg); }
 

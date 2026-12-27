@@ -11,8 +11,8 @@
 .nav__links { display: flex; align-items: center; gap: clamp(16px, 2.6vw, 34px); font-size: 13px; letter-spacing: 0; }
 .nav__links a { opacity: .8; transition: opacity .25s; white-space: nowrap; }
 .nav__links a:hover, .nav__links a.is-active { opacity: 1; }
-.nav__links .nav__order { opacity: 1; background: var(--blue); color: #fff; padding: 5px 13px; border-radius: 980px; }
-.nav__links .nav__order:hover { background: var(--blue-hover); }
+.nav__links .nav__order { opacity: 1; background: var(--brand); color: #fff; padding: 5px 13px; border-radius: 980px; }
+.nav__links .nav__order:hover { background: var(--accent-hover); }
 .nav__toggle { display: none; }
 
 @media (max-width: 800px) {
