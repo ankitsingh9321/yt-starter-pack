@@ -25,6 +25,19 @@ const SITE = {
     rexis: ["EdgeV4", "WMAX", "Anony Gaming", "Zoro Gaming", "Roxon", "Zodd", "Tou OP", "Desi Playz", "Nobby"],
   },
 
+  // YouTube channel of each client. Add a line here and the name becomes a link
+  youtube: {
+    "WMAX": "https://www.youtube.com/@WmaxGaming6",
+    "Joker Ki Haveli": "https://www.youtube.com/@Jokerkihavelii",
+    "EdgeV4": "https://www.youtube.com/@edgeV4",
+    "Anony Gaming": "https://www.youtube.com/@anonygamingg",
+    "Roxon": "https://www.youtube.com/@RoXon171",
+    "Zodd": "https://www.youtube.com/@ZoddGaming0001",
+    "Tou OP": "https://www.youtube.com/@touopgaming",
+    "Desi Playz": "https://www.youtube.com/@Desi__Playz",
+    "Nobby": "https://www.youtube.com/@nobby_bgmi",
+  },
+
   // Files in assets/thumbnails (big versions are in assets/thumbnails/large)
   thumbnails: [
     { file: "thumb-01.webp", alt: "Strongest iPad Player thumbnail" },
@@ -102,7 +115,19 @@ document.querySelectorAll("[data-instagram]").forEach((a) => {
 document.querySelectorAll("[data-clients]").forEach((ul) => {
   [...SITE.clients[ul.dataset.clients], "and many more"].forEach((name) => {
     const li = document.createElement("li");
-    li.textContent = name;
+    const url = SITE.youtube[name];
+    if (url) {
+      const a = document.createElement("a");
+      a.href = url;
+      a.target = "_blank";
+      a.rel = "noopener";
+      a.setAttribute("aria-label", name + " on YouTube");
+      a.innerHTML = '<span></span><svg viewBox="0 0 24 17" aria-hidden="true"><rect width="24" height="17" rx="4.5" fill="#f00"/><path d="M9.7 4.8v7.4l6.3-3.7z" fill="#fff"/></svg>';
+      a.firstChild.textContent = name;
+      li.append(a);
+    } else {
+      li.textContent = name;
+    }
     ul.append(li);
   });
 });

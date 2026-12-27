@@ -23,3 +23,6 @@
 .studio__clients li:last-child { color: var(--grey-text); font-weight: 400; }
 
 @media (max-width: 700px) { .about__grid { grid-template-columns: 1fr; } }
+.studio__clients a { display: inline-flex; align-items: center; gap: 9px; padding: 2px 0; }
+.studio__clients a:hover span { text-decoration: underline; }
+.studio__clients svg { flex: none; width: 22px; height: auto; aspect-ratio: 24 / 17; }
