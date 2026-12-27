@@ -1,0 +1,49 @@
+/* Hero. Default = simple stacked layout.
+   With .is-pinned (added by hero.js) the pieces float, then assemble on scroll. */
+.hero { background: #000; color: var(--mist); }
+.hero__stage { padding: 130px 0 90px; overflow: hidden; }
+.hero__intro { text-align: center; padding: 0 20px; }
+.hero__title { font-size: clamp(68px, 10.4vw, 190px); font-weight: 800; line-height: .94; letter-spacing: -.055em; }
+.hero__title span { display: inline-block; animation: word-in 1.1s var(--ease) both; }
+.hero__title span:nth-child(2) { animation-delay: .12s; }
+.hero__title span:nth-child(3) { animation-delay: .24s; }
+.hero__sub { margin: 26px auto 0; max-width: 32em; font-size: clamp(18px, 1.7vw, 24px); font-weight: 500; line-height: 1.33; text-wrap: balance; animation: word-in 1.1s .4s var(--ease) both; }
+.hero__cta { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; margin-top: 28px; animation: word-in 1.1s .52s var(--ease) both; }
+@keyframes word-in { from { opacity: 0; filter: blur(16px); transform: translateY(.35em); } }
+
+.hero__channel { margin-top: 80px; }
+.hero__caption { text-align: center; font-size: clamp(28px, 4vw, 52px); font-weight: 700; letter-spacing: -.035em; line-height: 1.1; margin-bottom: 28px; }
+
+.channel { --w: min(1040px, 92vw); position: relative; width: var(--w); margin: auto; padding: clamp(10px, 1.5vw, 18px); }
+.channel__frame { position: absolute; inset: 0; border-radius: clamp(20px, 2.4vw, 30px); background: #1d1d1f; }
+.channel > :not(.channel__frame) { position: relative; }
+.piece img { width: 100%; border-radius: clamp(9px, 1.1vw, 14px); animation: piece-in 1.3s .5s var(--ease) both; }
+.piece[data-piece="t2"] img { animation-delay: .6s; }
+.piece[data-piece="t3"] img { animation-delay: .7s; }
+.piece[data-piece="t4"] img { animation-delay: .8s; }
+@keyframes piece-in { from { opacity: 0; transform: translateY(70px) scale(.82); } }
+.channel__row { display: flex; align-items: center; gap: clamp(12px, 1.8vw, 20px); padding: clamp(12px, 1.6vw, 20px) 4px; }
+.channel__logo { flex: none; width: clamp(56px, 8vw, 96px); }
+.channel__logo img { border-radius: 50%; }
+.channel__meta { display: grid; line-height: 1.25; }
+.channel__meta strong { font-size: clamp(19px, 2.3vw, 28px); letter-spacing: -.03em; }
+.channel__meta span { color: #a1a1a6; font-size: clamp(13px, 1.3vw, 15px); }
+.channel__sub { margin-left: auto; background: var(--mist); color: #000; font-size: 14px; font-weight: 600; padding: 8px 16px; border-radius: 980px; }
+.channel__thumbs { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(8px, 1.1vw, 14px); }
+
+.hero.is-pinned { height: 280vh; height: 280svh; }
+.hero.is-pinned .hero__stage { position: sticky; top: 0; height: 100vh; height: 100svh; padding: 0; }
+.hero.is-pinned .hero__intro { position: absolute; inset: var(--nav-h) 0 0; z-index: 2; display: flex; flex-direction: column; align-items: center; justify-content: center; padding-bottom: 5vh; pointer-events: none; }
+.hero.is-pinned .hero__intro a { pointer-events: auto; }
+.hero.is-pinned .hero__intro.is-gone { visibility: hidden; }
+.hero.is-pinned .hero__channel { position: absolute; inset: var(--nav-h) 0 0; margin: 0; display: flex; flex-direction: column; justify-content: center; }
+.hero.is-pinned .channel { --w: min(1040px, 92vw, calc((100svh - 300px) / .43)); margin: 0 auto; }
+.hero.is-pinned .piece { will-change: transform; }
+
+@media (max-width: 700px) {
+  .hero__title span { display: block; }
+  .hero__title { font-size: clamp(60px, 21.5vw, 120px); line-height: .9; }
+  .hero__sub { max-width: 17em; }
+  .channel__thumbs { grid-template-columns: 1fr 1fr; }
+  .hero.is-pinned .channel { --w: min(92vw, calc((100svh - 260px) / .88)); }
+}

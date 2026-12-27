@@ -1,0 +1,40 @@
+/* 1. Thumbnail rows that slide in opposite directions */
+.marquee { overflow: hidden; touch-action: pan-y; cursor: grab; user-select: none; -webkit-user-select: none; }
+.marquee + .marquee { margin-top: clamp(12px, 1.5vw, 20px); }
+.marquee.is-dragging { cursor: grabbing; }
+.marquee__track { display: flex; width: max-content; will-change: transform; }
+.marquee__item { flex: none; padding: 0; width: clamp(270px, 33vw, 520px); margin-right: clamp(12px, 1.5vw, 20px); border-radius: clamp(12px, 1.3vw, 18px); overflow: hidden; cursor: inherit; }
+.marquee__item:focus-visible { outline-offset: -4px; }
+.marquee__item img { width: 100%; aspect-ratio: 16/9; object-fit: cover; pointer-events: none; transition: transform .7s var(--ease); }
+@media (hover: hover) { .marquee__item:hover img { transform: scale(1.045); } }
+
+/* 2. Snap slider used for banners and overlays */
+.gallery { --slide: min(1100px, 84vw); }
+.gallery--overlay { --slide: min(980px, 84vw, max(300px, (100svh - 330px) * 16 / 9)); }
+.gallery__track { display: flex; gap: clamp(14px, 2vw, 28px); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 6px calc((100% - var(--slide)) / 2); }
+.gallery__track::-webkit-scrollbar { display: none; }
+.gallery__slide { flex: none; width: var(--slide); scroll-snap-align: center; opacity: .4; transform: scale(.95); transition: opacity .7s var(--ease), transform .7s var(--ease); }
+.gallery__slide.is-current { opacity: 1; transform: none; }
+.gallery__media { display: block; width: 100%; padding: 0; overflow: hidden; border-radius: clamp(12px, 2vw, 26px); }
+.gallery--banner .gallery__media { aspect-ratio: 1546/423; }
+.gallery--overlay .gallery__media { aspect-ratio: 16/9; background: #1d1d1f; }
+.gallery__media img, .gallery__media video { width: 100%; height: 100%; object-fit: cover; }
+
+/* Dots + play button shared by all sliders */
+.controls { display: flex; justify-content: center; align-items: center; gap: 14px; margin-top: 30px; }
+.controls__dots { display: flex; align-items: center; height: 48px; padding: 0 12px; border-radius: 980px; background: rgba(134, 134, 139, .2); }
+.controls__dots button { padding: 16px 6px; }
+.controls__dots button::before { content: ""; display: block; width: 8px; height: 8px; border-radius: 4px; background: #86868b; }
+.controls__dots button.is-current::before { width: 44px; background: linear-gradient(currentColor, currentColor) 0 / calc(var(--progress, 1) * 100%) 100% no-repeat #86868b; }
+.controls__dots button { transition: none; }
+
+/* 3. Coverflow used for logos */
+.coverflow { --size: clamp(210px, 34vw, 420px); }
+.coverflow__stage { position: relative; height: calc(var(--size) + 20px); perspective: 1400px; touch-action: pan-y; }
+.coverflow__item { position: absolute; left: 50%; top: 10px; width: var(--size); height: var(--size); margin-left: calc(var(--size) / -2); padding: 0; border-radius: 22.5%; overflow: hidden; transition: transform .9s var(--ease), opacity .9s var(--ease); }
+.coverflow__item img { width: 100%; height: 100%; object-fit: cover; }
+
+@media (max-width: 480px) {
+  .controls__dots button { padding: 16px 4px; }
+  .controls__dots button.is-current::before { width: 28px; }
+}

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>YT Starter Pack | Gazab Gfx × Rexis Gfx</title>
+  <meta name="description" content="Custom YouTube logo, banner, stream overlay and thumbnail, designed by Gazab Gfx and Rexis Gfx.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..800&display=swap">
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/about.css">
+  <link rel="stylesheet" href="css/savings.css">
+  <link rel="stylesheet" href="css/sliders.css">
+  <link rel="stylesheet" href="css/order.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <link rel="stylesheet" href="css/lightbox.css">
+
+  <script src="js/config.js" defer></script>
+  <script src="js/savings.js" defer></script>
+  <script src="js/nav.js" defer></script>
+  <script src="js/lightbox.js" defer></script>
+  <script src="js/marquee.js" defer></script>
+  <script src="js/gallery.js" defer></script>
+  <script src="js/coverflow.js" defer></script>
+  <script src="js/hero.js" defer></script>
+  <script src="js/reveal.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__bar">
+      <a class="nav__brand" href="#home">YT Starter Pack</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+      <nav class="nav__links" id="nav-links" aria-label="Main">
+        <a href="#home">Home</a>
+        <a href="#thumbnails">Thumbnails</a>
+        <a href="#logo">Logo</a>
+        <a href="#banner">Banner</a>
+        <a href="#overlay">Overlay</a>
+        <a class="nav__order" data-order-link href="https://rzp.io/rzp/U1dZZrL">Order Now</a>
+        <a href="#contact">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HOME ============ -->
+    <section class="hero" id="home">
+      <div class="hero__stage">
+        <div class="hero__intro">
+          <h1 class="hero__title" aria-label="YT Starter Pack">
+            <span>YT</span> <span>STARTER</span> <span>PACK</span>
+          </h1>
+          <p class="hero__sub">Logo, banner, thumbnail and overlays. One look for your whole channel, for <span data-price></span>.</p>
+          <div class="hero__cta">
+            <a class="btn" data-order-link href="https://rzp.io/rzp/U1dZZrL">Order now</a>
+            <a class="btn btn--ghost" href="#thumbnails">See the work</a>
+          </div>
+        </div>
+
+        <div class="hero__channel">
+          <p class="hero__caption">It all comes together.</p>
+          <div class="channel" role="img" aria-label="Sample YouTube channel dressed with a matching banner, logo and thumbnails">
+            <div class="channel__frame"></div>
+            <div class="piece channel__banner" data-piece="banner"><img src="assets/banners/maxx-gaming.jpg" alt="" width="1546" height="423"></div>
+            <div class="channel__row">
+              <div class="piece channel__logo" data-piece="logo"><img src="assets/logos/maxx-gaming.webp" alt="" width="900" height="900"></div>
+              <div class="channel__meta">
+                <strong>Maxx Gaming</strong>
+                <span>Sample channel layout</span>
+              </div>
+              <span class="channel__sub">Subscribe</span>
+            </div>
+            <div class="channel__thumbs">
+              <div class="piece" data-piece="t1"><img src="assets/thumbnails/thumb-01.webp" alt="" width="960" height="540"></div>
+              <div class="piece" data-piece="t2"><img src="assets/thumbnails/thumb-07.webp" alt="" width="960" height="540"></div>
+              <div class="piece" data-piece="t3"><img src="assets/thumbnails/thumb-10.webp" alt="" width="960" height="540"></div>
+              <div class="piece" data-piece="t4"><img src="assets/thumbnails/thumb-14.webp" alt="" width="960" height="540"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT US ============ -->
+    <section class="section section--white about" id="about">
+      <div class="wrap">
+        <h2 class="headline reveal">About us. <span>Your whole channel, in one pack.</span></h2>
+        <p class="about__statement" data-word-fill>YT Starter Pack is everything your channel needs to look professional from day one: a custom logo, a banner, a streaming thumbnail, and overlays for 16:9 and 9:16. Buy each one alone and the bill climbs past <span data-single-low></span>. Get them together for <span data-price></span>.</p>
+
+        <!-- Price calculator, filled in by js/savings.js -->
+        <div class="savings reveal" id="savings">
+          <div class="savings__list">
+            <h3>Buying one by one</h3>
+            <p>Tap to pick what you need.</p>
+            <div class="savings__items" data-items></div>
+            <div class="savings__total"><span>Total</span><strong data-total></strong></div>
+          </div>
+          <div class="savings__pack">
+            <h3>YT Starter Pack</h3>
+            <p class="savings__price" data-price></p>
+            <p class="savings__result" data-result role="status"></p>
+            <div class="savings__bars" aria-hidden="true">
+              <div><span>One by one</span><i data-bar-single></i></div>
+              <div><span>Starter Pack</span><i data-bar-pack></i></div>
+            </div>
+            <a class="btn btn--white btn--big" data-order-link href="https://rzp.io/rzp/U1dZZrL">Book the pack</a>
+          </div>
+        </div>
+
+        <div class="about__grid">
+          <article class="studio reveal">
+            <div class="studio__art"><img src="assets/banners/gazab-gfx.jpg" alt="Gazab Gfx channel banner" width="1546" height="423" loading="lazy"></div>
+            <div class="studio__body">
+              <img class="studio__logo" src="assets/studios/gazab.webp" alt="Gazab Gfx logo" width="300" height="300">
+              <h3>Gazab Gfx</h3>
+              <a class="studio__link" data-instagram="gazab" href="#contact">@gazab_gfx</a>
+              <p>Has worked with</p>
+              <ul class="studio__clients" data-clients="gazab"></ul>
+            </div>
+          </article>
+          <article class="studio reveal">
+            <div class="studio__art studio__art--type" aria-hidden="true">
+              <div>REXIS GFX REXIS GFX REXIS GFX REXIS GFX&nbsp;</div>
+              <div>REXIS GFX REXIS GFX REXIS GFX REXIS GFX&nbsp;</div>
+              <div>REXIS GFX REXIS GFX REXIS GFX REXIS GFX&nbsp;</div>
+            </div>
+            <div class="studio__body">
+              <img class="studio__logo" src="assets/studios/rexis.webp" alt="Rexis Gfx logo" width="300" height="300">
+              <h3>Rexis Gfx</h3>
+              <a class="studio__link" data-instagram="rexis" href="#contact">@rexi6_gfx</a>
+              <p>Has worked with</p>
+              <ul class="studio__clients" data-clients="rexis"></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ THUMBNAILS ============ -->
+    <section class="section section--black" id="thumbnails">
+      <div class="wrap section__head">
+        <h2 class="headline reveal">Thumbnails. <span>Made to be clicked.</span></h2>
+        <button class="round-btn" type="button" data-marquee-toggle aria-label="Pause thumbnails" aria-pressed="false"></button>
+      </div>
+      <div class="marquee reveal" data-marquee="left" data-half="first"></div>
+      <div class="marquee reveal" data-marquee="right" data-half="second"></div>
+    </section>
+
+    <!-- ============ BANNER ============ -->
+    <section class="section section--grey" id="banner">
+      <div class="wrap section__head">
+        <h2 class="headline reveal">Banners. <span>Own the top of the page.</span></h2>
+      </div>
+      <div class="gallery gallery--banner reveal" data-gallery="banners" aria-label="Banner designs"></div>
+    </section>
+
+    <!-- ============ LOGO ============ -->
+    <section class="section section--white" id="logo">
+      <div class="wrap section__head">
+        <h2 class="headline reveal">Logos. <span>Known at a glance.</span></h2>
+      </div>
+      <div class="coverflow reveal" data-coverflow="logos" aria-label="Logo designs"></div>
+    </section>
+
+    <!-- ============ OVERLAY ============ -->
+    <section class="section section--black" id="overlay">
+      <div class="wrap section__head">
+        <h2 class="headline reveal">Overlays. <span>Animated for every stream.</span></h2>
+      </div>
+      <div class="gallery gallery--overlay reveal" data-gallery="overlays" aria-label="Stream overlay designs"></div>
+    </section>
+
+    <!-- ============ ORDER / BOOK ============ -->
+    <section class="section section--white order" id="order">
+      <div class="wrap">
+        <h2 class="headline reveal">Book your pack. <span>Pay once, get it all.</span></h2>
+        <div class="order__card reveal">
+          <div class="order__buy">
+            <p class="order__name">YouTube Starter Pack</p>
+            <p class="order__price" data-price></p>
+            <p class="order__compare"><s data-single-range></s> bought one by one</p>
+            <p class="order__note">All five designs, customized to your channel’s identity.</p>
+            <a class="btn btn--big" data-order-link href="https://rzp.io/rzp/U1dZZrL">Book now</a>
+            <p class="order__secure">You’ll pay on Razorpay’s secure page.</p>
+          </div>
+          <ul class="order__items">
+            <li><img src="assets/logos/no1storm.webp" alt="" loading="lazy"><span>Logo</span></li>
+            <li><img src="assets/banners/no1storm.jpg" alt="" loading="lazy"><span>Banner</span></li>
+            <li><img class="is-bottom" src="assets/overlays/op-noro.webp" alt="" loading="lazy"><span>Overlays</span></li>
+            <li><img src="assets/thumbnails/thumb-15.webp" alt="" loading="lazy"><span>Thumbnail</span></li>
+          </ul>
+        </div>
+        <ol class="steps">
+          <li class="reveal"><h3>Book</h3><p>Fill in your details and pay on Razorpay.</p></li>
+          <li class="reveal"><h3>Brief</h3><p>Send us your channel name, your style and any references you like.</p></li>
+          <li class="reveal"><h3>Go live</h3><p>Upload your new look and start streaming.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT US ============ -->
+    <section class="section section--grey contact" id="contact">
+      <div class="wrap contact__grid">
+        <div class="reveal">
+          <h2 class="headline">Contact us. <span>Tell us about your channel.</span></h2>
+          <div class="contact__links" data-contact-links></div>
+        </div>
+        <form class="brief reveal" id="brief">
+          <label>Your name<input name="name" autocomplete="name" required></label>
+          <label>Channel name or link<input name="channel" required></label>
+          <fieldset>
+            <legend>What do you need?</legend>
+            <div class="brief__chips">
+              <label><input type="checkbox" name="need" value="Full starter pack" checked><span>Full pack</span></label>
+              <label><input type="checkbox" name="need" value="Thumbnail"><span>Thumbnail</span></label>
+              <label><input type="checkbox" name="need" value="Logo"><span>Logo</span></label>
+              <label><input type="checkbox" name="need" value="Banner"><span>Banner</span></label>
+              <label><input type="checkbox" name="need" value="Overlay"><span>Overlay</span></label>
+            </div>
+          </fieldset>
+          <label>Style and references<textarea name="message" rows="4"></textarea></label>
+          <button class="btn btn--big" type="submit">Write the email</button>
+          <p class="brief__note" role="status">Opens your email app with everything filled in.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Order bar that follows you on phones -->
+  <div class="orderbar" id="orderbar">
+    <span><strong>YT Starter Pack</strong><span data-price></span></span>
+    <a class="btn" data-order-link href="https://rzp.io/rzp/U1dZZrL">Book now</a>
+  </div>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>YT Starter Pack by Gazab Gfx and Rexis Gfx</p>
+      <a href="#home">Back to top</a>
+    </div>
+  </footer>
+
+  <!-- ============ FULL SIZE VIEWER ============ -->
+  <dialog class="lightbox" id="lightbox" aria-label="Full size design">
+    <button class="lightbox__close" type="button" aria-label="Close">×</button>
+    <button class="lightbox__prev" type="button" aria-label="Previous">‹</button>
+    <img alt="">
+    <button class="lightbox__next" type="button" aria-label="Next">›</button>
+  </dialog>
+</body>
+</html>

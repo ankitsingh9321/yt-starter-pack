@@ -1,0 +1,6 @@
+# Original full-size artwork stays on this computer; the site uses assets/
+/Banner/
+/Logo/
+/Overlay/
+/Thumbnail/
+.vscode/

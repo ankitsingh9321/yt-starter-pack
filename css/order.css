@@ -1,0 +1,39 @@
+/* Book / order section */
+.order__card { display: grid; grid-template-columns: 1fr 1.25fr; margin-top: clamp(32px, 5vw, 64px); background: var(--mist); border-radius: 32px; overflow: hidden; }
+.order__buy { padding: clamp(30px, 5vw, 64px); display: flex; flex-direction: column; align-items: flex-start; justify-content: center; }
+.order__name { font-size: 21px; font-weight: 600; }
+.order__price { font-size: clamp(56px, 7.4vw, 96px); font-weight: 700; letter-spacing: -.05em; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.order__note { margin: 10px 0 28px; max-width: 20em; font-size: 19px; line-height: 1.4; }
+.order__secure { margin-top: 14px; font-size: 14px; color: var(--grey-text); }
+.order__items { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 12px; }
+.order__items li { position: relative; min-height: clamp(150px, 19vw, 250px); border-radius: 22px; overflow: hidden; }
+.order__items img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1s var(--ease); }
+.order__items li:hover img { transform: scale(1.06); }
+.order__items span { position: absolute; left: 12px; bottom: 12px; padding: 6px 13px; border-radius: 980px; font-size: 14px; font-weight: 600; color: #fff; background: rgba(22, 22, 23, .78); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+
+.steps { counter-reset: step; display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(24px, 4vw, 56px); margin-top: clamp(48px, 6vw, 80px); }
+.steps li { counter-increment: step; border-top: 1px solid var(--line); padding-top: 20px; }
+.steps h3 { font-size: 24px; letter-spacing: -.025em; }
+.steps h3::before { content: counter(step) ". "; color: var(--grey-text); }
+.steps p { color: var(--grey-text); margin-top: 6px; max-width: 24em; }
+
+@media (max-width: 800px) {
+  .order__card, .steps { grid-template-columns: 1fr; }
+}
+.order__items img.is-bottom { object-position: 0 100%; }
+
+.order__compare { color: var(--grey-text); font-size: 17px; }
+
+/* Order bar on phones */
+.orderbar { display: none; }
+@media (max-width: 800px) {
+  .orderbar {
+    position: fixed; z-index: 40; left: 10px; right: 10px; bottom: calc(10px + env(safe-area-inset-bottom));
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    padding: 10px 10px 10px 20px; border-radius: 980px; color: #fff;
+    background: rgba(29, 29, 31, .86); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px);
+    transform: translateY(150%); visibility: hidden; transition: transform .5s var(--ease), visibility .5s;
+  }
+  .orderbar.is-on { transform: none; visibility: visible; }
+  .orderbar > span { display: grid; font-size: 14px; line-height: 1.3; }
+}
