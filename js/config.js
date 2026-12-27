@@ -15,15 +15,10 @@ const SITE = {
     { name: "Overlay 16:9", low: 1200, high: 1200 },
   ],
 
-  email: "ankitram9321@gmail.com",
-  phone: "+919321007180",
   instagram: {
     gazab: "https://www.instagram.com/gazab_gfx/",
     rexis: "https://www.instagram.com/rexi6_gfx/",
   },
-  // Optional: paste a full link and it appears in Contact Us
-  whatsapp: "",
-  discord: "",
 
   clients: {
     gazab: ["WMAX", "Marvel Rowdy OP", "Joker Ki Haveli", "Avinash OP"],
@@ -52,6 +47,7 @@ const SITE = {
 
   // Files in assets/banners, all 1546 x 423
   banners: [
+    { file: "gazab-gfx.jpg", alt: "Gazab Gfx banner" },
     { file: "maxx-gaming.jpg", alt: "Maxx Gaming banner" },
     { file: "aerys-mono.jpg", alt: "Aerys Gaming black and white banner" },
     { file: "monkey-d-luffy.jpg", alt: "Monkey D Luffy banner" },
@@ -60,7 +56,6 @@ const SITE = {
     { file: "no1storm.jpg", alt: "No1Storm banner" },
     { file: "aerys-blue.jpg", alt: "Aerys Gaming blue banner" },
     { file: "matthew.jpg", alt: "Matthew banner" },
-    { file: "gazab-gfx.jpg", alt: "Gazab Gfx banner" },
   ],
 
   // Files in assets/logos, all square

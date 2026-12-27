@@ -30,7 +30,6 @@
   <script src="js/coverflow.js" defer></script>
   <script src="js/hero.js" defer></script>
   <script src="js/reveal.js" defer></script>
-  <script src="js/contact.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -121,7 +120,11 @@
 
         <div class="about__grid">
           <article class="studio reveal">
-            <div class="studio__art"><img src="assets/banners/gazab-gfx.jpg" alt="Gazab Gfx channel banner" width="1546" height="423" loading="lazy"></div>
+            <div class="studio__art studio__art--type studio__art--gazab" aria-hidden="true">
+              <div>GAZAB GFX GAZAB GFX GAZAB GFX GAZAB GFX&nbsp;</div>
+              <div>GAZAB GFX GAZAB GFX GAZAB GFX GAZAB GFX&nbsp;</div>
+              <div>GAZAB GFX GAZAB GFX GAZAB GFX GAZAB GFX&nbsp;</div>
+            </div>
             <div class="studio__body">
               <img class="studio__logo" src="assets/studios/gazab.webp" alt="Gazab Gfx logo" width="300" height="300">
               <h3>Gazab Gfx</h3>
@@ -204,7 +207,7 @@
         </div>
         <ol class="steps">
           <li class="reveal"><h3>Book</h3><p>Fill in your details and pay on Razorpay.</p></li>
-          <li class="reveal"><h3>Brief</h3><p>Send us your channel name, your style and any references you like.</p></li>
+          <li class="reveal"><h3>Brief</h3><p>DM us on Instagram with your channel name, your style and any references.</p></li>
           <li class="reveal"><h3>Go live</h3><p>Upload your new look and start streaming.</p></li>
         </ol>
       </div>
@@ -212,28 +215,20 @@
 
     <!-- ============ CONTACT US ============ -->
     <section class="section section--grey contact" id="contact">
-      <div class="wrap contact__grid">
-        <div class="reveal">
-          <h2 class="headline">Contact us. <span>Tell us about your channel.</span></h2>
-          <div class="contact__links" data-contact-links></div>
+      <div class="wrap">
+        <h2 class="headline reveal">Contact us. <span>Message us on Instagram.</span></h2>
+        <div class="contact__cards">
+          <a class="insta reveal" data-instagram="gazab" href="https://www.instagram.com/gazab_gfx/" target="_blank" rel="noopener">
+            <img class="insta__face" src="assets/studios/gazab.webp" alt="" width="300" height="300" loading="lazy">
+            <span class="insta__text"><strong>Gazab Gfx</strong><span>@gazab_gfx</span></span>
+            <svg class="insta__icon" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="ig-gazab" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset=".35" stop-color="#fa7e1e"/><stop offset=".6" stop-color="#d62976"/><stop offset=".85" stop-color="#962fbf"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><g fill="none" stroke="url(#ig-gazab)" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.4"/></g><circle cx="17.4" cy="6.6" r="1.4" fill="url(#ig-gazab)"/></svg>
+          </a>
+          <a class="insta reveal" data-instagram="rexis" href="https://www.instagram.com/rexi6_gfx/" target="_blank" rel="noopener">
+            <img class="insta__face" src="assets/studios/rexis.webp" alt="" width="300" height="300" loading="lazy">
+            <span class="insta__text"><strong>Rexis Gfx</strong><span>@rexi6_gfx</span></span>
+            <svg class="insta__icon" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="ig-rexis" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset=".35" stop-color="#fa7e1e"/><stop offset=".6" stop-color="#d62976"/><stop offset=".85" stop-color="#962fbf"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><g fill="none" stroke="url(#ig-rexis)" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.4"/></g><circle cx="17.4" cy="6.6" r="1.4" fill="url(#ig-rexis)"/></svg>
+          </a>
         </div>
-        <form class="brief reveal" id="brief">
-          <label>Your name<input name="name" autocomplete="name" required></label>
-          <label>Channel name or link<input name="channel" required></label>
-          <fieldset>
-            <legend>What do you need?</legend>
-            <div class="brief__chips">
-              <label><input type="checkbox" name="need" value="Full starter pack" checked><span>Full pack</span></label>
-              <label><input type="checkbox" name="need" value="Thumbnail"><span>Thumbnail</span></label>
-              <label><input type="checkbox" name="need" value="Logo"><span>Logo</span></label>
-              <label><input type="checkbox" name="need" value="Banner"><span>Banner</span></label>
-              <label><input type="checkbox" name="need" value="Overlay"><span>Overlay</span></label>
-            </div>
-          </fieldset>
-          <label>Style and references<textarea name="message" rows="4"></textarea></label>
-          <button class="btn btn--big" type="submit">Write the email</button>
-          <p class="brief__note" role="status">Opens your email app with everything filled in.</p>
-        </form>
       </div>
     </section>
   </main>
