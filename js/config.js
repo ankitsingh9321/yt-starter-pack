@@ -21,12 +21,15 @@ const SITE = {
   },
 
   clients: {
-    gazab: ["WMAX", "Marvel Rowdy OP", "Joker Ki Haveli", "Avinash OP"],
+    gazab: ["WMAX", "Marvel Rowdy OP", "Joker Ki Haveli", "Avinash OP", "Desi Playz", "Kadam OP"],
     rexis: ["EdgeV4", "WMAX", "Anony Gaming", "Zoro Gaming", "Roxon", "Zodd", "Tou OP", "Desi Playz", "Nobby"],
   },
 
   // YouTube channel of each client. Add a line here and the name becomes a link
   youtube: {
+    "Marvel Rowdy OP": "https://www.youtube.com/channel/UCLKMfx7pCMmM51m5POeOZIw",
+    "Avinash OP": "https://www.youtube.com/@AvinashOP2",
+    "Kadam OP": "https://www.youtube.com/KadamOP",
     "WMAX": "https://www.youtube.com/@WmaxGaming6",
     "Joker Ki Haveli": "https://www.youtube.com/@Jokerkihavelii",
     "EdgeV4": "https://www.youtube.com/@edgeV4",
