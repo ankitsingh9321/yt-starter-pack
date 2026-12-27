@@ -22,7 +22,7 @@ const SITE = {
 
   clients: {
     gazab: ["WMAX", "Marvel Rowdy OP", "Joker Ki Haveli", "Avinash OP"],
-    rexis: ["EdgeV4", "WMAX", "Anony Gaming", "Zoro Gaming"],
+    rexis: ["EdgeV4", "WMAX", "Anony Gaming", "Zoro Gaming", "Roxon", "Zodd", "Tou OP", "Desi Playz", "Nobby"],
   },
 
   // Files in assets/thumbnails (big versions are in assets/thumbnails/large)
